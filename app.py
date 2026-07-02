@@ -3,7 +3,7 @@ import pickle
 import numpy as np
 
 # Load the trained model
-with open("model_pickle.pkl", "rb") as file:
+with open("model_pickle (2)", "rb") as file:
     model = pickle.load(file)
 
 st.set_page_config(page_title="ML Prediction App", page_icon="🤖")
